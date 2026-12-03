@@ -1,0 +1,23 @@
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #202a3b;
+  background: #f5f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+input {
+  font: inherit;
+}
